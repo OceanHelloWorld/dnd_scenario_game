@@ -1,0 +1,23 @@
+{
+	"name": "workplace-dnd",
+	"version": "0.1.0",
+	"private": true,
+	"description": "A collaborative AI-DM tabletop RPG built on Notion. Players bring in real workspace pages (incident retros, profiles) and the worker generates a quest + character sheets from them.",
+	"scripts": {
+		"build": "tsc",
+		"check": "tsc --noEmit"
+	},
+	"engines": {
+		"node": ">=22.0.0",
+		"npm": ">=10.9.2"
+	},
+	"devDependencies": {
+		"@types/node": "^22.9.0",
+		"tsx": "^4.20.6",
+		"typescript": "^5.8.0"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "^0.96.0",
+		"@notionhq/workers": ">=0.0.0"
+	}
+}
